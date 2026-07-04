@@ -1,0 +1,113 @@
+{
+  "app": {
+    "title": "Journey",
+    "subtitle": "Analyseur de Temps de Trajet"
+  },
+  "nav": {
+    "search": "Recherche",
+    "presets": "Préréglages",
+    "language": "Langue",
+    "theme": "Thème"
+  },
+  "search": {
+    "baseLocation": "Lieu de base",
+    "departure": "Départ",
+    "destination": "Destination",
+    "departurePlaceholder": "Entrez le lieu de départ",
+    "destinationPlaceholder": "Entrez le lieu de destination",
+    "swap": "Intervertir les lieux",
+    "clear": "Effacer",
+    "departAt": "Départ à",
+    "arriveBy": "Arrivée à",
+    "startTime": "Heure de début",
+    "endTime": "Heure de fin",
+    "interval": "Intervalle",
+    "intervalUnit": "min",
+    "analyze": "Analyser les trajets",
+    "savedLocations": "Lieux enregistrés",
+    "savedTimePairs": "Plages horaires enregistrées",
+    "saveTimePair": "Enregistrer la plage horaire",
+    "timePairName": "Nom de la plage horaire",
+    "timePairSaved": "Plage horaire enregistrée avec succès",
+    "timePairSaveError": "Échec de l'enregistrement de la plage horaire",
+    "deleteTimePairError": "Échec de la suppression de la plage horaire",
+    "weekdays": "Semaine",
+    "weekend": "Week-end",
+    "timePairs": {
+      "morning": "Matin",
+      "evening": "Soir"
+    },
+    "addJourney": "Ajouter un trajet"
+  },
+  "advanced": {
+    "title": "Paramètres avancés",
+    "show": "Afficher les paramètres avancés",
+    "hide": "Masquer les paramètres avancés",
+    "targetTrafficModel": "Modèle de trafic cible",
+    "selectedDuration": "Durée sélectionnée",
+    "selectedDurationTooltip": "Choisissez entre le scénario de temps le plus court ou le plus long pour le modèle de trafic.",
+    "alternativeRoutes": "Itinéraires alternatifs",
+    "alternativeRouteDuration": "Itinéraire sélectionné",
+    "alternativeRouteDurationTooltip": "Choisissez entre le scénario de temps le plus court ou le plus long pour l'itinéraire alternatif.",
+    "activeTrafficModels": "Modèles de trafic actifs",
+    "trafficModels": {
+      "optimistic": "Optimiste",
+      "best_guess": "Estimation",
+      "pessimistic": "Pessimiste"
+    },
+    "durations": {
+      "shortest": "La plus courte",
+      "longest": "La plus longue"
+    },
+    "alternatives": {
+      "enabled": "Activés",
+      "disabled": "Désactivés"
+    }
+  },
+  "results": {
+    "title": "Résultats",
+    "table": "Tableau",
+    "chart": "Graphique",
+    "timeSlot": "Créneau",
+    "route": "Itinéraire",
+    "optimistic": "Optimiste",
+    "bestGuess": "Estimation",
+    "pessimistic": "Pessimiste",
+    "duration": "durée",
+    "distance": "Distance",
+    "optimal": "Optimal",
+    "wrapColumns": "Regrouper les colonnes de durée",
+    "unwrapColumns": "Développer les colonnes de durée",
+    "showAlternatives": "Afficher les alternatives",
+    "hideAlternatives": "Masquer les alternatives",
+    "noResults": "Aucun résultat. Configurez votre trajet et cliquez sur Analyser.",
+    "copied": "Copié dans le presse-papiers !",
+    "openInMaps": "Ouvrir dans Google Maps",
+    "columnFilter": "Filtrer les colonnes"
+  },
+  "presets": {
+    "save": "Enregistrer le préréglage",
+    "load": "Charger un préréglage",
+    "name": "Nom du préréglage",
+    "namePlaceholder": "Entrez le nom du préréglage",
+    "saveSuccess": "Préréglage enregistré avec succès",
+    "deleteConfirm": "Supprimer ce préréglage ?",
+    "noPresets": "Aucun préréglage enregistré."
+  },
+  "locations": {
+    "save": "Enregistrer le lieu",
+    "label": "Libellé",
+    "address": "Adresse",
+    "labelPlaceholder": "ex. Maison, Travail",
+    "addressPlaceholder": "Entrez l'adresse"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "close": "Fermer",
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite"
+  }
+}

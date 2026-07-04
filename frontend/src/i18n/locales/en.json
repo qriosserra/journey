@@ -1,0 +1,114 @@
+{
+  "app": {
+    "title": "Journey",
+    "subtitle": "Travel Time Analyzer"
+  },
+  "nav": {
+    "search": "Search",
+    "presets": "Presets",
+    "language": "Language",
+    "theme": "Theme"
+  },
+  "search": {
+    "baseLocation": "Base Location",
+    "departure": "Departure",
+    "destination": "Destination",
+    "departurePlaceholder": "Enter departure location",
+    "destinationPlaceholder": "Enter destination location",
+    "swap": "Swap locations",
+    "clear": "Clear",
+    "departAt": "Depart at",
+    "arriveBy": "Arrive by",
+    "startTime": "Start Time",
+    "endTime": "End Time",
+    "interval": "Interval",
+    "intervalUnit": "min",
+    "analyze": "Analyze Routes",
+    "savedLocations": "Saved Locations",
+    "savedTimePairs": "Saved Time Pairs",
+    "saveTimePair": "Save time pair",
+    "timePairName": "Time pair name",
+    "timePairSaved": "Time pair saved successfully",
+    "timePairSaveError": "Failed to save time pair",
+    "deleteTimePairError": "Failed to delete time pair",
+    "weekdays": "Weekdays",
+    "weekend": "Weekend",
+    "timePairs": {
+      "morning": "Morning",
+      "evening": "Evening"
+    },
+    "addJourney": "Add journey",
+    "errorDefault": "An error occurred while analyzing the route."
+  },
+  "advanced": {
+    "title": "Advanced Settings",
+    "show": "Show advanced settings",
+    "hide": "Hide advanced settings",
+    "targetTrafficModel": "Target Traffic Model",
+    "selectedDuration": "Selected Duration",
+    "selectedDurationTooltip": "Choose between the shortest or longest time scenario for the traffic model.",
+    "alternativeRoutes": "Alternative Routes",
+    "alternativeRouteDuration": "Selected Route",
+    "alternativeRouteDurationTooltip": "Choose between the shortest or longest time scenario for the alternative route.",
+    "activeTrafficModels": "Active Traffic Models",
+    "trafficModels": {
+      "optimistic": "Optimistic",
+      "best_guess": "Best Guess",
+      "pessimistic": "Pessimistic"
+    },
+    "durations": {
+      "shortest": "Shortest",
+      "longest": "Longest"
+    },
+    "alternatives": {
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    }
+  },
+  "results": {
+    "title": "Results",
+    "table": "Table",
+    "chart": "Chart",
+    "timeSlot": "Time Slot",
+    "route": "Route",
+    "optimistic": "Optimistic",
+    "bestGuess": "Best Guess",
+    "pessimistic": "Pessimistic",
+    "duration": "duration",
+    "distance": "Distance",
+    "optimal": "Optimal",
+    "wrapColumns": "Wrap duration columns",
+    "unwrapColumns": "Expand duration columns",
+    "showAlternatives": "Show alternatives",
+    "hideAlternatives": "Hide alternatives",
+    "noResults": "No results yet. Configure your journey and click Analyze.",
+    "copied": "Copied to clipboard!",
+    "openInMaps": "Open in Google Maps",
+    "columnFilter": "Filter columns"
+  },
+  "presets": {
+    "save": "Save Preset",
+    "load": "Load Preset",
+    "name": "Preset Name",
+    "namePlaceholder": "Enter preset name",
+    "saveSuccess": "Preset saved successfully",
+    "deleteConfirm": "Delete this preset?",
+    "noPresets": "No presets saved yet."
+  },
+  "locations": {
+    "save": "Save Location",
+    "label": "Label",
+    "address": "Address",
+    "labelPlaceholder": "e.g. Home, Work",
+    "addressPlaceholder": "Enter address"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "An error occurred"
+  }
+}

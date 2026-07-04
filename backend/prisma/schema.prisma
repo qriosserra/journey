@@ -1,0 +1,84 @@
+// Prisma schema for Journey Travel Time Analyzer
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model saved_location {
+  id        Int      @id @default(autoincrement())
+  label     String
+  address   String
+  latitude  Float
+  longitude Float
+  order     Int      @default(0)
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+
+  // Presets referencing this location as departure
+  departure_presets form_preset[] @relation("DepartureLocation")
+  // Presets referencing this location as destination
+  destination_presets form_preset[] @relation("DestinationLocation")
+
+  @@map("saved_location")
+}
+
+model custom_time_pair {
+  id         Int      @id @default(autoincrement())
+  label      String
+  start_time String   // HH:mm format
+  end_time   String   // HH:mm format
+  order      Int      @default(0)
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+
+  // Presets referencing this time pair
+  presets form_preset[]
+
+  @@map("custom_time_pair")
+}
+
+model form_preset {
+  id   Int    @id @default(autoincrement())
+  name String
+
+  // Referential: FK to saved locations (nullable for partial presets)
+  departure_location_id  Int?
+  departure_location     saved_location? @relation("DepartureLocation", fields: [departure_location_id], references: [id])
+  destination_location_id Int?
+  destination_location   saved_location? @relation("DestinationLocation", fields: [destination_location_id], references: [id])
+
+  // Fallback free-text values (used when no saved location is referenced)
+  departure_text  String?
+  destination_text String?
+
+  // Referential: FK to custom time pair (nullable)
+  custom_time_pair_id Int?
+  custom_time_pair    custom_time_pair? @relation(fields: [custom_time_pair_id], references: [id])
+
+  // Fallback time values (used when no saved time pair is referenced)
+  start_time String?
+  end_time   String?
+
+  // Search settings
+  interval                         Int     @default(15)
+  trip_mode                        String  @default("depart_at") // "depart_at" or "arrive_by"
+  target_traffic_model             String  @default("pessimistic") // "optimistic", "best_guess", "pessimistic"
+  include_optimistic               Boolean @default(true)
+  include_best_guess               Boolean @default(true)
+  include_pessimistic              Boolean @default(true)
+  selected_traffic_model_duration  String  @default("longest") // "shortest", "longest"
+  alternative_routes_enabled       Boolean @default(true)
+  selected_alternative_route_duration String @default("shortest") // "shortest", "longest"
+
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+
+  @@index([departure_location_id], name: "form_preset_ix_departure_location_id")
+  @@index([destination_location_id], name: "form_preset_ix_destination_location_id")
+  @@index([custom_time_pair_id], name: "form_preset_ix_custom_time_pair_id")
+  @@map("form_preset")
+}
